@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 
+    form => get the input from the user 
+    
+    
+    required
+    value
+    name
+    id
+    for
+    placeholder
+    readonly
+    disabled
+    multiple size="4"
+maxlength
+
+min="2026-02-15" max="2026-02-26"
+    -->
+
+    <form action="">
+        <label for="firstname">Enter your Name?</label>
+        <input type="text" id="firstname" name="fname" required placeholder="Eg , muthu" maxlength="10"> <br>
+        <label for="fathername">Enter Father Name?</label>
+        <input type="text" id="fathername" name="fathername" required placeholder="Eg. raja"> <br>
+        <label for="">Choose the Gender</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female <br>
+
+        <label for="">Choose your Course</label>
+        <input type="checkbox" name="course" value="C">C
+        <input type="checkbox" name="course" value="C++">C++
+        <input type="checkbox" name="course" value="Java">Java
+        <input type="checkbox" name="course" value="Python">Python <br>
+        <label for="">Enter your District</label>
+        <input type="text" value="Trichy" readonly> <br>
+
+        <label for="">Enter your Email</label>
+        <input type="email" name="emailid" disabled> <br>
+
+        <label for="">Enter your Password</label>
+        <input type="password" name="pass"> <br>
+
+        <label for="">Address</label>
+        <textarea rows="3" cols="5" name="address"></textarea> <br>
+
+        <label for="">Food</label>
+
+        <select name="food" id="" multiple size="4">
+            <optgroup label="Breakfast">
+                <option value="Idly">Idly</option>
+                <option value="Dosa">Dosa</option>
+            </optgroup>
+            <optgroup label="Lunch">
+                <option value="Meals">Meals</option>
+            </optgroup>
+            <optgroup label="Dinner">
+                <option value="Panipoori" selected>Panipoori</option>
+            </optgroup>
+        </select> <br>
+
+        <input type="date" value="2026-02-05" min="2026-02-15" max="2026-02-26"> <br>
+        <input type="time"> <br>
+
+        <input type="datetime-local"> <br>
+
+        <input type="week"> <br>
+        <input type="month"> <br>
+
+        <input type="color"> <br>
+
+        <input type="url"> <br>
+
+        <input type="search"> <br>
+
+        <input type="number" min="18" max="100"> <br>
+
+        <input type="range"> <br>
+
+        <input type="file">
+
+
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+
+        let ss = {
+            firname:"siva",
+            lastname:"kumar",
+            age:33,
+            address:"trichy",
+            fullName: function(age,address){
+                console.log(this.firname + this.lastname , age , address);
+                
+            }
+        }
+
+
+        let s2={
+            firname:"Boopathi",
+            lastname:"rj",
+        }
+        ss.fullName(34,"trichy")
+        ss.fullName.call(s2,34,"trichy")
+        ss.fullName.apply(s2,[34,"trichy"])
+    </script>
+</body>
+
+</html>

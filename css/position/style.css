@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+.box {
+    border: 2px solid;
+    /* width: 200px; */
+    height: 200px;
+    background: seagreen;
+    font-size: 30px;
+    /* position: static;
+    left: 40px; */ 
+} 
+.box1 {
+    /* position: relative;
+    left: 200px;
+    top: 300px;
+    right: 300px */
+} 
+/* .box2{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.box3{
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.box4{
+    position: absolute;
+    bottom: 0;
+}
+
+.box5
+{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+} */
+
+/* .box2{
+    position: fixed;
+    right: 0;
+}
+
+.box3{
+    position: sticky;
+    top: 5px;
+} */

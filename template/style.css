@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header{
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+     height: 80px;
+     background: #b3efff94;
+     position: fixed;
+     width: 100%;
+     box-shadow: 0 0 10px ;
+}
+.logo{
+    /* border: 2px solid green; */
+    width: 100px;
+   
+}
+
+.logo img{
+    width: 100%;
+    height:  100%;
+    object-fit: contain;
+}
+
+nav{
+    /* border: 2px solid; */
+    width: 500px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height:100% ;
+    /* border: 2px solid ; */
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700
+    ;
+}
+
+.banner{
+    /* border: 2px solid; */
+    height: 100vh;
+    background: url(./img/photo-1523293182086-7651a899d37f.avif) no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+}
+
+.banner .box{
+    /* border: 2px solid; */
+    width: 300px;
+    align-self: center;
+}
+
+.container{
+    border: 2px solid;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(24, 40, 25);
+    gap: 30px;
+}
+
+.card{
+    /* border: 2px solid; */
+    width: 300px;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 20px;
+    border-radius: 50px;
+     
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+
+.card-inside{
+    /* border: 2px solid red; */
+    width: inherit;
+    height: inherit;
+    background: rgba(3, 41, 42, 0.365);
+    position: absolute;
+    left: -300px;
+    transition: 1s;
+}
+
+.card:hover .card-inside{
+    left: 0;
+    
+}
+
+.card-inside1{
+    position: absolute;
+    left: -50px;
+    top: -50px;
+   
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    transition: 1s;
+      background: rgba(3, 41, 42, 0.365);
+}
+
+.card:hover .card-inside1{
+    /* width: 100%;
+    height: 100%; */
+    transform: scale(10,10);
+}

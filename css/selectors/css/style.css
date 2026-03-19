@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* element / tag selector */
+
+
+p{
+    background-color: seagreen;
+}
+
+/* class selector => duplicate */
+.bg-red{
+    background-color: red;
+}
+
+.bg-blue{
+    background-color: yellow !important;
+}
+
+/* unique  */
+#bg-orange{
+    background-color: orange;
+}
+
+
+#bg-teal{
+    background-color: teal ;
+}
+
+/* group selector */
+h1,h2,p{
+    background-color: seagreen;
+}

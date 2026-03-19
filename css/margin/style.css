@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    border: 2px solid red;
+    width: 300px;
+    height: 300px;
+    float: left;
+    margin-right: 20px;
+    padding: 1rem;
+    text-align: justify;
+    position: relative;
+    
+    /* margin-top: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px;
+    margin-right: 60px; */
+
+    /* margin: 20px 30px 50px 60px; */
+    /* margin: 20px 30px  60px; */
+    /* margin: 20px 30px  ;
+    margin: 20px  ; */
+    /* padding-top: 30px;
+    padding-right: 40px;
+    padding-left: 50px;
+    padding-bottom: 80px; */
+    /* padding: 20px 30px 40px 50px;
+    padding: 20px 30px 40px ;
+    padding: 20px 30px  ;
+    padding: 20px ;
+    margin: 0 auto; */ 
+    overflow: hidden;
+}
+/* 
+.box1{
+     padding: 50px;
+    margin: 50px;
+    
+} */
+
+.small-box{
+    border: 2px solid gold;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background: rgba(139, 0, 139, 0.379);
+    backdrop-filter: blur(2px);
+    transition: 1s;
+    z-index: -1;
+}
+
+.box:hover .small-box{
+    transform: scale(20,20);
+}
